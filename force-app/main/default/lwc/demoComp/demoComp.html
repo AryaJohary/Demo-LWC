@@ -1,0 +1,11 @@
+<template>
+  <lightning-card title="Demo Card">
+    <p>API Value - {value}</p>
+    <lightning-button onclick={showChild} variant="brand" label="Show"></lightning-button>
+    <lightning-button onclick={hideChild} variant="brand" label="Hide"></lightning-button>
+    <lightning-button onclick={throwError} variant="brand" label="Throw error"></lightning-button>
+    <template if:true={showChildVal}>
+      <c-demo-child-comp throw-error={shouldThrowError}></c-demo-child-comp>
+    </template> 
+  </lightning-card>
+</template>

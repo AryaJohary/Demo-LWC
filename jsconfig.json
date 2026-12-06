@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": ["ESNext", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "checkJs": true,
+    "allowSyntheticDefaultImports": true,
+    "paths": {
+      "c/*": ["./force-app/main/default/lwc/*"],
+      "lightning/*": ["./.sfdx/typings/lwc/*"]
+    }
+  },
+  "include": ["./force-app/**/*", "./.sfdx/typings/**/*"],
+  "exclude": ["node_modules", ".vscode", ".localdevserver"]
+}

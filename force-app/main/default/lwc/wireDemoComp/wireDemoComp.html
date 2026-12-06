@@ -1,0 +1,25 @@
+<template>
+  <lightning-card title="Wire Demo Card">
+    <lightning-input
+      label="Filter Items"
+      value={searchKey}
+      onchange={handleSearchChange}>
+    </lightning-input>
+
+    <template if:true={items.length}>
+      <ul>
+        <template for:each={items} for:item="item">
+          <li key={item}>{item}</li>
+        </template>
+      </ul>
+    </template>
+
+    <template if:true={errorMsg}>
+      <p>Error: {errorMsg}</p>
+    </template>
+  </lightning-card>
+  <lightning-card>
+    <lightning-button label="Get All At Once" onclick={triggerImperitiveMethod}></lightning-button>
+    <p>{allData}</p>
+  </lightning-card>
+</template>
